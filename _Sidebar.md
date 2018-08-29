@@ -19,7 +19,7 @@
 
 ## Information
 
-* [Change Log](https://github.com/qingkong1998/qing kong/blob/master/CHANGELOG.md)
+* [CHANGELOG](https://github.com/qingkong1998/qing kong/blob/master/CHANGELOG.md)
 
 > 作者：qingkong
 链接：https://github.com/qingkong1998/ios/wiki

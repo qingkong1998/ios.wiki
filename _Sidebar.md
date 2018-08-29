@@ -15,7 +15,7 @@
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
 * [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [windows下生成githubssh公钥]（windows下生成githubssh公钥)
+* [windows下生成githubssh公钥]（https://github.com/qingkong1998/ios/wiki/windows下生成githubssh公钥)
 
 ## Information
 

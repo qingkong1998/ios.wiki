@@ -1,7 +1,4 @@
 最近公司准备用coding了，以前都是直接用的github，但是有时候会出现连不上的状况，所以就转移到了国内的coding，不得不说，这个确定挺好用的，而且现在还有了更高级的功能，webIDE，能够在线编辑你的代码，是不是很爽？当然，使用它之前第一步就是要配置SSH key的公钥，下面说下windows如何生成ssh公钥:
-
-
-
 1. 安装git，从程序目录打开 "Git Bash" ,或者直接用git shell，github自带的工具
 2. 键入命令：ssh-keygen -t rsa -C "email@email.com"
   "email@email.com"是github账号

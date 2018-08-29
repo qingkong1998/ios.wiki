@@ -19,9 +19,9 @@
 
 ## Information
 
-* [Change Log](https://github.com/qingkong/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/qingkong1998/qing kong/blob/master/CHANGELOG.md)
 
 作者：qingkong
-链接：https://qingkong.im/post/5a3216c8f265da43333e6b54
+链接：https://github.com/qingkong1998/ios/wiki
 来源：qingkong
 著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。

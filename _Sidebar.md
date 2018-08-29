@@ -2,8 +2,8 @@
 
 * [Getting Started with Kingfisher](https://github.com/qingkong/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [Install Kingfisher](https://github.com/qingkong/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/qingkong/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://qingkong.github.io/Kingfisher/)
+    * [Cheat Sheet](https://github.com/qingkong1998/qingkong/wiki/Cheat-Sheet)
+* [API Reference](http://qingkong.github.io/qingkong/)
 
 ## Migration Guide
 
@@ -15,7 +15,7 @@
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
 * [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [Open a pull request](https://github.com//qingkong1998/qingkong/compare)
 
 ## Information
 

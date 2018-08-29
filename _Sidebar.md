@@ -10,7 +10,7 @@
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
-## Communication
+## 杂项
 
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)

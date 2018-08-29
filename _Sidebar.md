@@ -18,7 +18,7 @@
 * [安装jruby和rails创建 application](安装jruby和rails创建application)
 * [windows安装charlock_holmes](https://my.oschina.net/zengde/blog/860672)
 * [U+MinGW编译Windows系统](U+MinGW编译Windows系统)
-* []()
+* [windows下最新PHP开发环境配置(Apache+Mysql+PHP)](windows下最新PHP开发环境配置(Apache+Mysql+PHP))
 * []()
 * []()
 * []()

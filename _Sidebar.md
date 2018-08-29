@@ -16,6 +16,20 @@
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
 * [windows系统设置SSHKEY公钥](windows下生成githubssh公钥)
 * [安装jruby和rails创建 application](安装jruby和rails创建application)
+* [windows安装charlock_holmes](https://my.oschina.net/zengde/blog/860672)
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 
 ## Information
 

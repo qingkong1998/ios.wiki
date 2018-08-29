@@ -1,4 +1,4 @@
- Foundation字符串,集合类  
+ # Foundation字符串,集合类  
   
 ## 字符串[理解]  
   

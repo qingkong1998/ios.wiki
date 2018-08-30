@@ -17,7 +17,7 @@
 * [windows系统设置SSHKEY公钥](windows下生成githubssh公钥)
 * [安装jruby和rails创建 application](安装jruby和rails创建application)
 * [windows安装charlock_holmes](https://my.oschina.net/zengde/blog/860672)
-* [U+MinGW编译Windows系统](U+MinGW编译Windows系统)
+* [ICU使用MinGW编译Windows系统](ICU使用MinGW编译Windows系统)
 * [windows下最新PHP开发环境配置(Apache+Mysql+PHP)](windows下最新PHP开发环境配置(Apache+Mysql+PHP))
 * [整合Wikitten和MDwiki搭建个人知识库](整合Wikitten和MDwiki搭建个人知识库)
 * [windows下配置apache+php环境](windows下配置apache+php环境)

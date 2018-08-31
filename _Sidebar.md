@@ -18,7 +18,7 @@
 * [安装jruby和rails创建application](安装jruby和rails创建application)
 * [windows安装charlock_holmes](windows安装charlock_holmes)
 * [ICU使用MinGW编译Windows系统](ICU使用MinGW编译Windows系统)
-* [windows下最新PHP开发环境配置(Apache+Mysql+PHP.html)](windows下最新PHP开发环境配置Apache+Mysql+PHP).html)
+* [windows下最新PHP开发环境配置(Apache+Mysql+PHP)](windows下最新PHP开发环境配置(Apache+Mysql+PHP)
 * [整合Wikitten和MDwiki搭建个人知识库](整合Wikitten和MDwiki搭建个人知识库.html)
 * [windows下配置apache+php环境](windows下配置apache+php环境)
 * [一款支持Markdown语法的Wiki知识管理系统Wikitten搭建教程](一款支持Markdown语法的Wiki知识管理系统Wikitten搭建教程.html)

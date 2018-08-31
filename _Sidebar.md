@@ -23,7 +23,7 @@
 * [windows下配置apache+php环境](windows下配置apache+php环境)
 * [一款支持Markdown语法的Wiki知识管理系统Wikitten搭建教程](一款支持Markdown语法的Wiki知识管理系统Wikitten搭建教程.html)
 * [原生成带有目录的Markdown格式文档](原生成带有目录的Markdown格式文档)
-* [rubygem本地安装方法]()
+* [rubygem本地安装方法](安装jruby和rails创建-application)
 * [](.html)
 * [](.html)
 * [](.html)

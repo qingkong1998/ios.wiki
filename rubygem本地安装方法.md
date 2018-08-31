@@ -1,0 +1,1 @@
+[rubygem本地安装方法](https://blog.csdn.net/sdulibh/article/details/50275723)

@@ -1,6 +1,7 @@
-[rubygem本地安装方法](https://blog.csdn.net/sdulibh/article/details/50275723)
+# [rubygem本地安装方法](https://blog.csdn.net/sdulibh/article/details/50275723)
 
-
+## 安装完成tocmd,给markdown文件添加大纲目录：
+```
   684  gem sources --add https://gems.ruby-china.org/ --remove https://rubygems.org/
   685  gem sources -l
   686  sudo gem install tocmd
@@ -21,3 +22,4 @@
   701  gem sources -a http://gems.rubyforge.org
   702  gem install tocmd-0.4.3.gem  -p
   703  sudo gem install tocmd-0.4.3.gem  -p
+```

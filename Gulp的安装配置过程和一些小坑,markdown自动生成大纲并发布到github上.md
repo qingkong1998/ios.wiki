@@ -320,5 +320,6 @@ please see the Getting Started guide:
 
 https://gruntjs.com/getting-started
 
-C:\Users\qingkong>
 ```
+
+[markdown自动生成大纲并发布到github上](https://github.com/i5ting/docto)

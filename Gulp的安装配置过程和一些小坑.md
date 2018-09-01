@@ -18,3 +18,5 @@ Gulp Error: Cannot find module 'jshint/src/cli'
 那是你没安装这个模块 直接npm install gulp-load-plugins
 
 要保存在package.json的话 就npm install gulp-load-plugins --save
+
+sudo npm install gulp-concat -g

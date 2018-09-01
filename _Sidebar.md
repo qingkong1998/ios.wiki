@@ -13,7 +13,7 @@
 ## 杂项
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ.html)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [windows系统设置SSHKEY公钥](windows系统设置SSHKEY公钥)
+* [windows下生成githubssh公钥](windows下生成githubssh公钥)
 * [安装jruby和rails创建application](安装jruby和rails创建application)
 * [ICU使用MinGW编译Windows系统](ICU使用MinGW编译Windows系统)
 * [windows下最新PHP开发环境配置(Apache+Mysql+PHP)](windows下最新PHP开发环境配置(Apache+Mysql+PHP))

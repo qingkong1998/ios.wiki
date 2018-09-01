@@ -1,1 +1,0 @@
-[一款支持Markdown语法的Wiki知识管理系统Wikitten搭建教程](https://www.moerats.com/archives/549/)

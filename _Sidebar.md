@@ -22,7 +22,7 @@
 * [一款支持Markdown语法的Wiki知识管理系统Wikitten搭建教程](一款支持Markdown语法的Wiki知识管理系统Wikitten搭建教程)
 * [原生成带有目录的Markdown格式文档](原生成带有目录的Markdown格式文档)
 * [rubygem本地安装方法](rubygem本地安装方法)
-* [Octopress:像黑客一样写博客](Octopress:像黑客一样写博客)
+* [Octopress像黑客一样写博客](Octopress像黑客一样写博客)
 * []()
 * []()
 * []()

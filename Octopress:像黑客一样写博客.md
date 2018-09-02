@@ -1,0 +1,1 @@
+[Octopress:像黑客一样写博客 ](http://williamherry.com/blog/2012/07/20/octopress-setup/)

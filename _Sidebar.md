@@ -23,6 +23,7 @@
 * [原生成带有目录的Markdown格式文档](原生成带有目录的Markdown格式文档)
 * [rubygem本地安装方法](rubygem本地安装方法)
 * [Octopress像黑客一样写博客](Octopress像黑客一样写博客)
+* [[Octopress像黑客一样写博客]]
 * []()
 * []()
 * []()

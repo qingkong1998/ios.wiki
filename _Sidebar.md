@@ -14,7 +14,7 @@
 
 * [ICU使用MinGW编译Windows系统](./preview/ICU使用MinGW编译Windows系统.html)
 
-* [index](./preview/index.html)
+* [index](./index)
 
 * [Octopress像黑客一样写博客](./preview/Octopress像黑客一样写博客.html)
 

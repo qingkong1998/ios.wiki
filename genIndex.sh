@@ -11,7 +11,7 @@ do
                        #做自己的工作.
                     if [ "${file##*.}" = "html" ]; then
 			  #echo $1"/"$file >>a.txt
-				echo -e "[[$1"/"$file]]\n"  >>  $INIT_PATH/index.md 	
+				echo -e "* [$(basename $name .html)]($1"/"$file)\n"  >>  $INIT_PATH/index.md 	
                    fi
                 fi
 

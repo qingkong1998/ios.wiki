@@ -1,6 +1,4 @@
 ## iOS开发笔记
-* [[FAQ]]
-* [[Ask a question]]
 * [[windows系统设置SSHKEY公钥]]
 * [[安装jruby和rails创建application]]
 * [[ICU使用MinGW编译Windows系统]]

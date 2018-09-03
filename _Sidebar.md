@@ -11,13 +11,8 @@
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
 ## 杂项
-<<<<<<< HEAD
-* [[FAQ]]
-* [Ask a question]
-=======
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ.html)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
->>>>>>> 419786e26e41082d8402750e7a2d17a8f7da8df6
 * [[windows下生成githubssh公钥]]
 * [安装jruby和rails创建application]
 * [ICU使用MinGW编译Windows系统]

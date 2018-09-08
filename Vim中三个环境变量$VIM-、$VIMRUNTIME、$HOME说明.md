@@ -1,0 +1,1 @@
+[Vim中三个环境变量$VIM 、$VIMRUNTIME、$HOME说明](https://blog.csdn.net/whm2300/article/details/9131771)

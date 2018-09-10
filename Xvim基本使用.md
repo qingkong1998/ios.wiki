@@ -3,7 +3,8 @@
 ****编译器：Xcode 8.1 ****
 ****Xvim下载地址：https://github.com/XVimProject/XVim ****
 ****基本指令： ****
-****vim三种可以选择的模式****
+****
+vim三种可以选择的模式****
 Normal mode:Vim的缺省模式，在该模式下运行命令。
 Insert mode:在该模式下插入/写文本。
 Visual mode:在该模式下可以选择一块文本区域，并对该区域内的文本执行命令或编辑操作。

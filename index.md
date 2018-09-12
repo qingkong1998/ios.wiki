@@ -6,6 +6,8 @@
 
 * [Foundation字符串,集合类](./Foundation字符串,集合类.md)
 
+* [git操作导图](./git操作导图.md)
+
 * [Gulp的安装配置过程和一些小坑,markdown自动生成大纲并发布到github上](./Gulp的安装配置过程和一些小坑,markdown自动生成大纲并发布到github上.md)
 
 * [History](./History.md)
@@ -16,7 +18,7 @@
 
 * [index](./index.md)
 
-* [Octopress像黑客一样写博客](./Octopress像黑客一样写博客.md)
+* [Index](./Index.md)
 
 * [rubygem本地安装方法](./rubygem本地安装方法.md)
 

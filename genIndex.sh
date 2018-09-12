@@ -15,17 +15,49 @@ do
                     elif [ "${file##*.}" = "html" ]; then
                             #echo $1"/"$file >>a.txt
                             echo -e "* [$(basename $name .html)]($1"/"$file)\n"  >>  $INIT_PATH/Index.md
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/makedownpad.css/toc\/style\/makedownpad.css/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/GitHub2.css/toc\/style\/GitHub2.css/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/GitHub.css/toc\/style\/GitHub.css/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/github2-d731afd4f624c99a4b19ad69f3083cd6d02b81d5.css/toc\/style\/github2-d731afd4f624c99a4b19ad69f3083cd6d02b81d5.css/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/Clearness Dark.css/toc\/style\/Clearness Dark.css/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/Clearness.css/toc\/style\/Clearness.css/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/css\/zTreeStyle\/zTreeStyle.css/toc\/css\/zTreeStyle\/zTreeStyle.css/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/ztree_toc.js/toc\/js\/ztree_toc.js/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/ztree_toc.min.js/toc\/js\/ztree_toc.min.js/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/jquery-1.4.4.min.js/toc\/js\/jquery-1.4.4.min.js/g'
+find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/jquery.ztree.all-3.5.min.js/toc\/js\/jquery.ztree.all-3.5.min.js/g'
                    fi
                 fi
-
 done
 }
 INIT_PATH="."
-sudo rm -rf ./preview/*
-sudo rm -rf ./index.md
+sudo rm -rf $INIT_PATH/preview/*
+sudo rm -rf $INIT_PATH/index.md
+sudo rm Index.html
 sudo tocmd -d .
 echo -e '## ios开发技术\n'  >   $INIT_PATH/index.md ;
-sudo tocmd -f $INIT_PATH/Index.md
+echo -e '## ios开发技术\n'  >   $INIT_PATH/Index.md ;
 ergodic $INIT_PATH
-cp -r $INIT_PATH/images ./preview/images
-sudo tocmd -f Index.md
+sudo tocmd -f $INIT_PATH/Index.md
+cp -r $INIT_PATH/images/ ./preview/
+cp -r /var/lib/gems/2.5.0/gems/tocmd-0.4.3/vendor/toc/ $INIT_PATH/preview/
+sudo mv preview/Index.html $INIT_PATH/
+cd $INIT_PATH/
+find . -type f -name "Index.html" | xargs perl -pi -e 's/preview\/Index.html/Index.html/g'
+find . -type f -name "*.html" | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/makedownpad.css/toc\/style\/makedownpad.css/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/GitHub2.css/toc\/style\/GitHub2.css/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/GitHub.css/toc\/style\/GitHub.css/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/github2-d731afd4f624c99a4b19ad69f3083cd6d02b81d5.css/toc\/style\/github2-d731afd4f624c99a4b19ad69f3083cd6d02b81d5.css/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/Clearness Dark.css/toc\/style\/Clearness Dark.css/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/Clearness.css/toc\/style\/Clearness.css/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/css\/zTreeStyle\/zTreeStyle.css/toc\/css\/zTreeStyle\/zTreeStyle.css/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/ztree_toc.js/toc\/js\/ztree_toc.js/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/ztree_toc.min.js/toc\/js\/ztree_toc.min.js/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/jquery-1.4.4.min.js/toc\/js\/jquery-1.4.4.min.js/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/jquery.ztree.all-3.5.min.js/toc\/js\/jquery.ztree.all-3.5.min.js/g'
+sudo mv $INIT_PATH/assets/* $INIT_PATH/preview/images/
+sudo rm -rf $INIT_PATH/assets
+#sudo mv preview/Index.html $INIT_PATH/
+

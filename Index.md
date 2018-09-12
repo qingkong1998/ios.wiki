@@ -1,8 +1,12 @@
+## ios开发技术
+
 * [ARC与MRC(内存管理)](./preview/ARC与MRC(内存管理).html)
 
 * [_Footer](./preview/_Footer.html)
 
 * [Foundation字符串,集合类](./preview/Foundation字符串,集合类.html)
+
+* [git操作导图](./preview/git操作导图.html)
 
 * [Gulp的安装配置过程和一些小坑,markdown自动生成大纲并发布到github上](./preview/Gulp的安装配置过程和一些小坑,markdown自动生成大纲并发布到github上.html)
 
@@ -12,7 +16,7 @@
 
 * [ICU使用MinGW编译Windows系统](./preview/ICU使用MinGW编译Windows系统.html)
 
-* [Octopress像黑客一样写博客](./preview/Octopress像黑客一样写博客.html)
+* [Index](./preview/Index.html)
 
 * [rubygem本地安装方法](./preview/rubygem本地安装方法.html)
 

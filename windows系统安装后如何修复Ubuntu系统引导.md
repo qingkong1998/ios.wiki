@@ -9,7 +9,9 @@ mkdir /mnt/ubuntu;
 mount /dev/sda5 /mnt/ubuntu;
 
 mount /dev/sda2 /mnt/ubuntu/boot;
+
 grub-install --root-directory=/mnt/ubuntu /dev/sda;
+
 重启电脑进入Ubuntu,终端输入：
 
 grub-install；

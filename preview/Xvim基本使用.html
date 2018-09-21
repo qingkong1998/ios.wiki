@@ -1,0 +1,253 @@
+
+	    <html>
+	      <head>
+				  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	        <title>Xvim基本使用</title>
+					
+					<link href="toc/style/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css" media="all" rel="stylesheet" type="text/css"/>
+					<link href="toc/style/github2-d731afd4f624c99a4b19ad69f3083cd6d02b81d5.css" media="all" rel="stylesheet" type="text/css"/>
+					<link href="toc/css/zTreeStyle/zTreeStyle.css" media="all" rel="stylesheet" type="text/css"/>
+			
+				  <style>
+					pre {
+					    counter-reset: line-numbering;
+					    border: solid 1px #d9d9d9;
+					    border-radius: 0;
+					    background: #fff;
+					    padding: 0;
+					    line-height: 23px;
+					    margin-bottom: 30px;
+					    white-space: pre;
+					    overflow-x: auto;
+					    word-break: inherit;
+					    word-wrap: inherit;
+					}
+
+					pre a::before {
+					  content: counter(line-numbering);
+					  counter-increment: line-numbering;
+					  padding-right: 1em; /* space after numbers */
+					  width: 25px;
+					  text-align: right;
+					  opacity: 0.7;
+					  display: inline-block;
+					  color: #aaa;
+					  background: #eee;
+					  margin-right: 16px;
+					  padding: 2px 10px;
+					  font-size: 13px;
+					  -webkit-touch-callout: none;
+					  -webkit-user-select: none;
+					  -khtml-user-select: none;
+					  -moz-user-select: none;
+					  -ms-user-select: none;
+					  user-select: none;
+					}
+
+					pre a:first-of-type::before {
+					  padding-top: 10px;
+					}
+
+					pre a:last-of-type::before {
+					  padding-bottom: 10px;
+					}
+
+					pre a:only-of-type::before {
+					  padding: 10px;
+					}
+			
+					.highlight { background-color: #ffffcc } /* RIGHT */
+					</style>
+	      </head>
+	      <body>
+				  <div>
+							<div style='width:25%;'>
+									<ul id="tree" class="ztree" style='width:100%'>
+		
+									</ul>
+							</div>
+			        <div id='readme' style='width:70%;margin-left:20%;'>
+			          	<article class='markdown-body'>
+			            	<style>.highlight .hll { background-color: #ffffcc }
+.highlight  { background: #f0f0f0; }
+.highlight .c { color: #60a0b0; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #FF0000 } /* Error */
+.highlight .k { color: #007020; font-weight: bold } /* Keyword */
+.highlight .o { color: #666666 } /* Operator */
+.highlight .ch { color: #60a0b0; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #60a0b0; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #007020 } /* Comment.Preproc */
+.highlight .cpf { color: #60a0b0; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #60a0b0; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #60a0b0; background-color: #fff0f0 } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .gr { color: #FF0000 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888888 } /* Generic.Output */
+.highlight .gp { color: #c65d09; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #0044DD } /* Generic.Traceback */
+.highlight .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #007020 } /* Keyword.Pseudo */
+.highlight .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #902000 } /* Keyword.Type */
+.highlight .m { color: #40a070 } /* Literal.Number */
+.highlight .s { color: #4070a0 } /* Literal.String */
+.highlight .na { color: #4070a0 } /* Name.Attribute */
+.highlight .nb { color: #007020 } /* Name.Builtin */
+.highlight .nc { color: #0e84b5; font-weight: bold } /* Name.Class */
+.highlight .no { color: #60add5 } /* Name.Constant */
+.highlight .nd { color: #555555; font-weight: bold } /* Name.Decorator */
+.highlight .ni { color: #d55537; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #007020 } /* Name.Exception */
+.highlight .nf { color: #06287e } /* Name.Function */
+.highlight .nl { color: #002070; font-weight: bold } /* Name.Label */
+.highlight .nn { color: #0e84b5; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #bb60d5 } /* Name.Variable */
+.highlight .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #bbbbbb } /* Text.Whitespace */
+.highlight .mb { color: #40a070 } /* Literal.Number.Bin */
+.highlight .mf { color: #40a070 } /* Literal.Number.Float */
+.highlight .mh { color: #40a070 } /* Literal.Number.Hex */
+.highlight .mi { color: #40a070 } /* Literal.Number.Integer */
+.highlight .mo { color: #40a070 } /* Literal.Number.Oct */
+.highlight .sa { color: #4070a0 } /* Literal.String.Affix */
+.highlight .sb { color: #4070a0 } /* Literal.String.Backtick */
+.highlight .sc { color: #4070a0 } /* Literal.String.Char */
+.highlight .dl { color: #4070a0 } /* Literal.String.Delimiter */
+.highlight .sd { color: #4070a0; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #4070a0 } /* Literal.String.Double */
+.highlight .se { color: #4070a0; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #4070a0 } /* Literal.String.Heredoc */
+.highlight .si { color: #70a0d0; font-style: italic } /* Literal.String.Interpol */
+.highlight .sx { color: #c65d09 } /* Literal.String.Other */
+.highlight .sr { color: #235388 } /* Literal.String.Regex */
+.highlight .s1 { color: #4070a0 } /* Literal.String.Single */
+.highlight .ss { color: #517918 } /* Literal.String.Symbol */
+.highlight .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #06287e } /* Name.Function.Magic */
+.highlight .vc { color: #bb60d5 } /* Name.Variable.Class */
+.highlight .vg { color: #bb60d5 } /* Name.Variable.Global */
+.highlight .vi { color: #bb60d5 } /* Name.Variable.Instance */
+.highlight .vm { color: #bb60d5 } /* Name.Variable.Magic */
+.highlight .il { color: #40a070 } /* Literal.Number.Integer.Long */</style>
+<p><a href="https://blog.csdn.net/wmmhwj/article/details/53513885">Xvim基本使用</a></p>
+
+<p>*<strong><em>编译器：Xcode 8.1 *</em></strong>
+*<strong><em>Xvim下载地址：https://github.com/XVimProject/XVim *</em></strong>
+*<strong><em>基本指令： *</em></strong></p>
+
+<hr>
+
+<p>vim三种可以选择的模式****
+Normal mode:Vim的缺省模式，在该模式下运行命令。
+Insert mode:在该模式下插入/写文本。
+Visual mode:在该模式下可以选择一块文本区域，并对该区域内的文本执行命令或编辑操作。</p>
+
+<p>Vim 允许你在文本中放置自定义的标记。命令 &quot;ma&quot; 用 a 标记当前的光标位置。你可以在文本中使用 26 个标记（a到z）。这些标记是不可见的，只是一个由 Vim 记住的位置。</p>
+
+<p>Xvim 中支持文件本地标记，但是不支持全局标记.”.”标记以及gi已被支持</p>
+
+<p>b或B ：光标左移一个字至字首</p>
+
+<p>h ：光标左移一个字符 
+l ：光标右移一个字符</p>
+
+<p>k或Ctrl+p：光标上移一行 
+j或Ctrl+n ：光标下移一行</p>
+
+<p>w或W ：光标右移一个字至字首</p>
+
+<p>) ：光标移至句尾 
+( ：光标移至句首 
+}：光标移至段落开头 
+{：光标移至段落结尾</p>
+
+<p>H ：光标移至屏幕顶行 
+M ：光标移至屏幕中间行 
+L ：光标移至屏幕最后行 
+0：（注意是数字零）光标移至当前行首 
+$：光标移至当前行尾</p>
+
+<p>“^”：移动到光标所在行的行首
+ G     移动到这个文件的最后一行（常用）
+nG n为数字。移动到这个文件的第n行。例如20G则会移动到这个文件的第20行（可配合：set nu） 
+gg 移动到这个文件的第一行，相当于1G（常用） 
+n n为数字。光标向下移动n行（常用）</p>
+
+<p>% 括号匹配</p>
+
+<p>Ctrl + d 向下滚动半屏 
+Ctrl + u 向上滚动半屏 
+Ctrl + f 向下滚动一屏 
+Ctrl + b 向上滚动一屏 
+zz/zb/zt: 光标所在的行将被移到屏幕的中间(zz), 底部(zb), 最上面(zt) 
+ctrl+i 向前跳到前几次光标位置 
+ctrl+o 向后跳到后几次光标位置 
+gd 如果要打开当前光标位置的定义文件，在Xvim中使用gd代替gf
+ i 在当前位置生前插入
+I 在当前行首插入
+a 在当前位置后插入
+ A 在当前行尾插入
+o 在当前行之后插入一行
+ O 在当前行之前插入一行</p>
+
+<p>x：剪切当前字符到剪贴板。
+X 删除当前字符的前一个字符。X=dh
+dd 删除当前行
+D 删除当前字符至行尾。D=d$
+d：剪贴选择的内容到剪贴板
+dd：剪切当前行
+y：拷贝选择的内容到剪贴板 
+yy：拷贝当前行 
+Y：拷贝当前行 
+c：剪贴选择的内容到剪贴板并且进入插入模式。 
+cc：剪切当前行并且进入插入模式 
+C：和 D 类似，最后进入插入模式 
+r 修改光标所在字符 
+J 你可以把两行连起来，这意味着两行间的换行符被删除了 
+gu或者gU 形象一点的解释就是小u意味着转为小写；大U意味着转为大写.剩下的就是对这两个命令的限定（限定操作的行，字母，单词）等等</p>
+
+<p>u或者Ctrl+r 撤销操作 
+v或者V 切换Visual mode模式</p>
+
+<p>/text　　查找text，按n健查找下一个，按N健查找前一个。 
+?text　　查找text，反向查找，按n健查找下一个，按N健查找前一个。 
+s 替换 
+g 替换全部 
+n 下一个 
+N 前一个 
+支持icu格式正则表达式</p>
+
+<p>下面的命令不能工作</p>
+
+<p>:%s/xxxx/yyyy/ 
+Xvim不能替换每行首个出现的单词，下面是替换全部的出现的单词</p>
+
+<p>:%s/xxxx/yyyy/g </p>
+
+			          	</article>
+			        </div>
+					</div>
+	      </body>
+	    </html>
+			<script type="text/javascript" src="toc/js/jquery-1.4.4.min.js"></script>
+			<script type="text/javascript" src="toc/js/jquery.ztree.all-3.5.min.js"></script>
+			<script type="text/javascript" src="toc/js/ztree_toc.js"></script>
+			<SCRIPT type="text/javascript" >
+			<!--
+			$(document).ready(function(){
+				$('#tree').ztree_toc({
+					is_auto_number:true,
+					documment_selector:'.markdown-body'
+				});
+			});
+			//-->
+			</SCRIPT>
+	  

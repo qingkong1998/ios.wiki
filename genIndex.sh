@@ -33,17 +33,21 @@ done
 }
 INIT_PATH="."
 sudo rm -rf $INIT_PATH/preview/*
+# sudo rm -rf $INIT_PATH/preview
 sudo rm -rf $INIT_PATH/index.md
 sudo rm Index.html
+sudo rm preview/Index.html
 sudo tocmd -d .
+sudo chown qingkong preview
+sudo chmod 777 preview
 echo -e '## ios开发技术\n'  >   $INIT_PATH/index.md ;
 echo -e '## ios开发技术\n'  >   $INIT_PATH/Index.md ;
 ergodic $INIT_PATH
 sudo tocmd -f $INIT_PATH/Index.md
 cp -r $INIT_PATH/images/ ./preview/
 cp -r /var/lib/gems/2.5.0/gems/tocmd-0.4.3/vendor/toc/ $INIT_PATH/preview/
-sudo mv preview/Index.html $INIT_PATH/
 cd $INIT_PATH/
+sudo mv preview/Index.html $INIT_PATH/
 find . -type f -name "Index.html" | xargs perl -pi -e 's/preview\/Index.html/Index.html/g'
 find . -type f -name "*.html" | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/g'
 find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/makedownpad.css/toc\/style\/makedownpad.css/g'
@@ -57,6 +61,9 @@ find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gem
 find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/ztree_toc.min.js/toc\/js\/ztree_toc.min.js/g'
 find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/jquery-1.4.4.min.js/toc\/js\/jquery-1.4.4.min.js/g'
 find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/js\/jquery.ztree.all-3.5.min.js/toc\/js\/jquery.ztree.all-3.5.min.js/g'
+sudo cp Index.html preview/
+cd preview
+find . -type f -name "Index.html" | xargs perl -pi -e 's/preview\///g'
 sudo mv $INIT_PATH/assets/* $INIT_PATH/preview/images/
 sudo rm -rf $INIT_PATH/assets
 #sudo mv preview/Index.html $INIT_PATH/

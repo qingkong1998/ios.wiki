@@ -88,3 +88,17 @@ sup {
 		word-wrap: break-word;
 	}
 }
+
+window.open(url, '_blank').location;
+
+// **TIPS:**
+// AJAX获取URL的话 一定要加上**async:false**呦。
+
+$.ajax({
+        type: 'POST',
+        url: '/echo/json/',
+        async: false,
+        success: function (data) {
+            window.open(data, '_blank').location;
+        }
+    });

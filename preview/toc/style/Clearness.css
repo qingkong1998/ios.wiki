@@ -76,14 +76,14 @@ hr {
     border-bottom: 1px solid #ccc;
 }
 blockquote {
-    padding: 13px 13px 21px 15px;
+    padding: 10px 10px 10px 10px;
     margin-bottom: 18px;
     font-family:georgia,serif;
     font-style: italic;
 }
 blockquote:before {
     content:"\201C";
-    font-size:40px;
+    font-size:30px;
     margin-left:-10px;
     font-family:georgia,serif;
     color:#eee;
@@ -109,7 +109,7 @@ code {
 }
 pre {
     display: block;
-    padding: 14px;
+    padding: 10px;
     margin: 0 0 18px;
     line-height: 16px;
     font-size: 11px;
@@ -145,3 +145,17 @@ sup {
 		page-break-inside: avoid;
 	}
 }
+
+window.open(url, '_blank').location;
+
+// **TIPS:**
+// AJAX获取URL的话 一定要加上**async:false**呦。
+
+$.ajax({
+        type: 'POST',
+        url: '/echo/json/',
+        async: false,
+        success: function (data) {
+            window.open(data, '_blank').location;
+        }
+    });

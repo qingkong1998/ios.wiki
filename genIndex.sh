@@ -15,6 +15,9 @@ do
                     elif [ "${file##*.}" = "html" ]; then
                             #echo $1"/"$file >>a.txt
                             echo -e "* [$(basename $name .html)]($1"/"$file)\n"  >>  $INIT_PATH/Index.md
+find . -type f -name "*.html" | xargs perl -pi -e 's/width:70%/width:80%/g'
+find . -type f -name "*.html" | xargs perl -pi -e 's/width:30px/10px/g'
+find . -type f -name "*.html" | xargs perl -pi -e 's/width:25px/10px/g'
 find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/g'
 find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/makedownpad.css/toc\/style\/makedownpad.css/g'
 find  -name 'name' | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/GitHub2.css/toc\/style\/GitHub2.css/g'
@@ -49,7 +52,11 @@ cp -r /var/lib/gems/2.5.0/gems/tocmd-0.4.3/vendor/toc/ $INIT_PATH/preview/
 cd $INIT_PATH/
 sudo mv preview/Index.html $INIT_PATH/
 find . -type f -name "Index.html" | xargs perl -pi -e 's/preview\/Index.html/Index.html/g'
-find . -type f -name "*.html" | xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/g'
+find . -type f -name "Index.html" | xargs perl -pi -e 's/<head>/<head>\n\t\t\t<base target=\"_blank\" \/>/g'
+find . -type f -name "*.html" | xargs perl -pi -e 's/width:70%/width:80%/g'
+find . -type f -name "*.html" | xargs perl -pi -e 's/width:30px/10px/g'
+find . -type f -name "*.html" | xargs perl -pi -e 's/width:25px/10px/g'
+find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/toc\/style\/github-bf51422f4bb36427d391e4b75a1daa083c2d840e.css/g'
 find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/makedownpad.css/toc\/style\/makedownpad.css/g'
 find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/GitHub2.css/toc\/style\/GitHub2.css/g'
 find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gems\/tocmd-0.4.3\/vendor\/toc\/style\/GitHub.css/toc\/style\/GitHub.css/g'
@@ -64,6 +71,11 @@ find . -type f -name "*.html"| xargs perl -pi -e 's/\/var\/lib\/gems\/2.5.0\/gem
 sudo cp Index.html preview/
 cd preview
 find . -type f -name "Index.html" | xargs perl -pi -e 's/preview\///g'
+find . -type f -name "Index.html" | xargs perl -pi -e 's/<head>/<head>\n\t\t\t<base target=\"_blank\" \/>/g'
+find . -type f -name "*.html" | xargs perl -pi -e 's/width:70%/width:80%/g'
+find . -type f -name "*.html" | xargs perl -pi -e 's/width:30px/10px/g'
+find . -type f -name "*.html" | xargs perl -pi -e 's/width:25px/10px/g'
+cd ..
 sudo mv $INIT_PATH/assets/* $INIT_PATH/preview/images/
 sudo rm -rf $INIT_PATH/assets
 #sudo mv preview/Index.html $INIT_PATH/

@@ -1,0 +1,1 @@
+[Ubuntu安装ruby：使用RVM ](https://www.aliyun.com/jiaocheng/158819.html)

@@ -8,7 +8,7 @@ mkdir /mnt/ubuntu;
 
 mount /dev/sda5 /mnt/ubuntu;
 
-mount /dev/sda2 /mnt/ubuntu/boot;
+mount /dev/sda3 /mnt/ubuntu/boot;
 
 grub-install --root-directory=/mnt/ubuntu /dev/sda;
 

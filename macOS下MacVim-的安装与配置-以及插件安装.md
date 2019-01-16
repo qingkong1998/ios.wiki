@@ -1,0 +1,1 @@
+[macOS下MacVim 的安装与配置 以及插件安装](https://www.jianshu.com/p/2465e07dd59a)

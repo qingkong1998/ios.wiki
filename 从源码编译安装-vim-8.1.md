@@ -1,0 +1,1 @@
+[从源码编译安装 vim 8.1](https://github.com/Valloric/YouCompleteMe/wiki/Building-Vim-from-source)

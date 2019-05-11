@@ -1,3 +1,2 @@
-[Ubuntu备份与恢复](https://cloud.tencent.com/developer/article/1349201)
+[ubuntu系统备份还原到相同电脑、另一台电脑](https://blog.csdn.net/laukal/article/details/81260569)
 
-https://blog.csdn.net/xuxuchuan/article/details/81411809
